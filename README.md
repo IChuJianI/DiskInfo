@@ -45,7 +45,7 @@
 
 ## 开源许可
 
-DiskInfo 以 MIT 许可证开源，全文见 [LICENSE](LICENSE)。SMART 解释引擎移植自 CrystalDiskInfo；上游 MIT 许可、随应用分发的第三方组件与资源声明见 [DiskInfo_THIRD_PARTY_NOTICES.md](DiskInfo_THIRD_PARTY_NOTICES.md)，应用内「关于 → 开源许可」提供同样的完整清单。
+DiskInfo 以 MIT 许可证开源，全文见 [LICENSE](LICENSE)。SMART 解释引擎移植自 CrystalDiskInfo；上游 MIT 许可、第三方组件、资源与品牌素材声明见 [DiskInfo_THIRD_PARTY_NOTICES.md](DiskInfo_THIRD_PARTY_NOTICES.md)，应用内「关于 → 开源许可」提供同样的完整清单。
 
 | 项目 | 角色 | 许可证 | 地址 |
 | --- | --- | --- | --- |
