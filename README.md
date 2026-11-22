@@ -4,6 +4,8 @@
 
 <img src="icon-build/store_icon_1024.png" width="216" alt="DiskInfo 应用图标" title="DiskInfo 应用图标">
 
+<p align="right">DiskInfo 现已登陆华为应用商店，点击图标进行下载 <a href="https://appgallery.huawei.com/app/detail?id=com.52wfun.diskinfo&amp;channelId=SHARE&amp;source=appshare"><img src="store/icon/appgallery_icon_400.png" width="64" alt="华为应用市场下载 DiskInfo" title="华为应用市场下载 DiskInfo"></a></p>
+
 ## 功能
 
 - **外接 USB 硬盘**：插入硬盘或硬盘盒后自动扫描，识别型号、容量、总线、接口、传输模式、外形规格与转速
@@ -38,7 +40,7 @@
 - `entry/src/main/cpp/` — C++ SMART 解释核心与 NAPI 桥接
 - `entry/src/main/resources/rawfile/` — SMART 名称字典与许可全文
 - `tools/` — 应用图标与商店宣传图生成脚本
-- `store/` — 应用商店图标与宣传图
+- `store/` — 应用商店徽章与宣传图
 - `icon-build/` — 分层图标源文件与导出预览
 
 ## 开源许可
